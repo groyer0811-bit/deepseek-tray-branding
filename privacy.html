@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Politique de confidentialité — DeepSeek Tray</title>
+  <style>
+    :root { color-scheme: dark; }
+    body { margin: 0; padding: 48px 24px; background: #16181d; color: #e6e8ee;
+           font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { max-width: 720px; margin: 0 auto; }
+    h1 { font-size: 26px; margin: 0 0 4px; }
+    p.updated { color: #8891a1; margin-top: 0; font-size: 14px; }
+    h2 { font-size: 18px; margin-top: 30px; }
+    a { color: #8ab4f8; }
+    li { margin-bottom: 6px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Politique de confidentialité</h1>
+  <p class="updated">Dernière mise à jour : décembre 2026</p>
+
+  <p>
+    DeepSeek Tray est une application personnelle exécutée sur l'ordinateur de son auteur.
+    Elle utilise l'autorisation OAuth 2.0 de Google pour lire et modifier les données de
+    Google Calendar et de Google Tasks du compte qui a donné son accord.
+  </p>
+
+  <h2>1. Quelles données sont consultées</h2>
+  <ul>
+    <li><strong>Google Calendar</strong> (<code>calendar</code>) : événements, titres, dates, lieux,
+      descriptions, participants.</li>
+    <li><strong>Google Tasks</strong> (<code>tasks</code>) : listes de tâches, intitulés, échéances,
+      notes.</li>
+  </ul>
+  <p>Aucune autre donnée Google n'est demandée (pas de Gmail, pas de Drive, pas de contacts).</p>
+
+  <h2>2. Comment elles sont utilisées</h2>
+  <p>
+    Uniquement pour répondre aux questions posées dans l'application et, si l'utilisateur le
+    demande explicitement, pour créer ou modifier un événement ou une tâche. Les extraits lus
+    sont envoyés au modèle de langage local utilisé par l'application, afin de formuler la
+    réponse ; ils ne sont pas conservés dans un service externe.
+  </p>
+
+  <h2>3. Stockage et sécurité</h2>
+  <ul>
+    <li>Le jeton d'accès Google est stocké localement, chiffré par Windows (DPAPI), dans le
+      profil de l'utilisateur : <code>%APPDATA%\deepseek-tray\google-auth.dat</code>.</li>
+    <li>Il est illisible pour un autre compte Windows et n'est jamais transmis à un serveur
+      autre que les API Google elles-mêmes.</li>
+    <li>Aucun identifiant Google ni mot de passe n'est stocké par l'application.</li>
+  </ul>
+
+  <h2>4. Partage</h2>
+  <p>
+    Aucune donnée n'est vendue, louée ni partagée avec des tiers. Rien n'est publié sur un
+    serveur appartenant à l'auteur de l'application.
+  </p>
+
+  <h2>5. Conservation et suppression</h2>
+  <ul>
+    <li>Supprimer le fichier <code>google-auth.dat</code>, ou lancer
+      <code>scripts\google-setup.ps1 -Reset</code>, efface l'autorisation locale.</li>
+    <li>L'accès peut être révoqué à tout moment sur
+      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+  </ul>
+
+  <h2>6. Contact</h2>
+  <p>
+    Pour toute question : <a href="mailto:groyer0811@gmail.com">groyer0811@gmail.com</a>.
+  </p>
+</main>
+</body>
+</html>

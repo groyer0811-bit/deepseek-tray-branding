@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DeepSeek Tray — assistant local</title>
+  <style>
+    :root { color-scheme: dark; }
+    body { margin: 0; padding: 48px 24px; background: #16181d; color: #e6e8ee;
+           font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { max-width: 720px; margin: 0 auto; }
+    h1 { font-size: 28px; margin: 0 0 4px; }
+    p.lead { color: #a8b0bf; margin-top: 0; }
+    h2 { font-size: 18px; margin-top: 32px; }
+    code { background: #23262e; padding: 2px 6px; border-radius: 4px; font-size: 14px; }
+    a { color: #8ab4f8; }
+    footer { margin-top: 40px; color: #8891a1; font-size: 14px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>DeepSeek Tray</h1>
+  <p class="lead">Assistant local pour Windows, relié à un proxy DeepSeek qui tourne sur votre ordinateur.</p>
+
+  <h2>À quoi sert cette application</h2>
+  <p>
+    DeepSeek Tray est une petite carte de saisie posée sur le bureau. Elle envoie vos questions
+    à un proxy qui tourne en local (<code>127.0.0.1</code>), jamais à un serveur tiers.
+    Quand une question porte sur votre agenda ou vos tâches, elle lit votre Google Calendar et
+    vos Google Tasks pour y répondre, et peut y créer ou modifier un élément si vous le demandez.
+  </p>
+
+  <h2>Données Google utilisées</h2>
+  <ul>
+    <li><strong>Google Calendar</strong> — lire vos événements, en créer ou en modifier à votre demande.</li>
+    <li><strong>Google Tasks</strong> — lire vos tâches, en créer ou en modifier à votre demande.</li>
+  </ul>
+  <p>
+    Aucune donnée Google n'est envoyée à un serveur : tout reste sur votre machine. Le jeton
+    d'accès est chiffré par Windows (DPAPI) dans votre profil utilisateur. Détails dans la
+    <a href="privacy.html">politique de confidentialité</a>.
+  </p>
+
+  <footer>
+    Application personnelle, non publiée sur les stores. Contact :
+    <a href="mailto:groyer0811@gmail.com">groyer0811@gmail.com</a>
+  </footer>
+</main>
+</body>
+</html>
